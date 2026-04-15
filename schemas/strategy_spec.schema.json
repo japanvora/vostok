@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StrategySpec",
+  "type": "object",
+  "required": [
+    "name",
+    "timeframe",
+    "indicators",
+    "entry",
+    "exit",
+    "sizing"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 3
+    },
+    "description": {
+      "type": "string"
+    },
+    "timeframe": {
+      "type": "string"
+    },
+    "universe": {
+      "type": "object"
+    },
+    "indicators": {
+      "type": "array"
+    },
+    "entry": {
+      "type": "object"
+    },
+    "exit": {
+      "type": "object"
+    },
+    "sizing": {
+      "type": "object"
+    },
+    "risk": {
+      "type": "object"
+    },
+    "model_filter": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

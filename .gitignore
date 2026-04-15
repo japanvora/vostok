@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Runtime artifacts
+artifacts/data/
+artifacts/models/
+artifacts/reports/
+artifacts/tmp/
+logs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Build
+dist/
+build/
+*.egg-info/
